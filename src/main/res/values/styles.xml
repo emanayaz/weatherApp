@@ -1,0 +1,6 @@
+<resources>
+    <!-- Simple theme without custom colors -->
+    <style name="Theme.WeatherApp" parent="Theme.Material3.DayNight">
+        <!-- No custom colors to avoid errors -->
+    </style>
+</resources>

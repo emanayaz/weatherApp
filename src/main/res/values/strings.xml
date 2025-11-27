@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Weather Pro</string>
+    <string name="search_hint">Search city…</string>
+    <string name="search_button">Search</string>
+    <string name="feels_like">FEELS LIKE</string>
+    <string name="humidity">HUMIDITY</string>
+    <string name="wind_speed">WIND</string>
+    <string name="forecast_title">3-DAY FORECAST</string>
+    <string name="loading_text">Loading weather data…</string>
+    <string name="error_city_not_found">City not found</string>
+    <string name="error_network">Network error</string>
+    <string name="initial_message">Search for a city to see weather information</string>
+</resources>

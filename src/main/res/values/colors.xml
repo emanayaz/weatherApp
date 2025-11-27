@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- ALL Required Colors -->
+    <color name="primary_blue">#FF667eea</color>
+    <color name="light_blue">#FF764ba2</color>
+    <color name="background_gray">#FFF5F5F5</color>
+    <color name="card_white">#FFFFFFFF</color>
+    <color name="text_dark">#FF2D3436</color>
+    <color name="text_gray">#FF636E72</color>
+    <color name="text_light">#FF999999</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#FF1E88E5</color>
+    <color name="gradient_end">#FF4FC3F7</color>
+    <color name="gradient_dark_start">#FF0D47A1</color>
+    <color name="gradient_dark_end">#FF1976D2</color>
+    <color name="card_background">#B3FFFFFF</color>
+
+    <!-- Soft Gradient Colors -->
+    <color name="gradient_soft_start">#FF667eea</color>
+    <color name="gradient_soft_end">#FF764ba2</color>
+    <color name="search_background">#4DFFFFFF</color>
+    <color name="card_soft_white">#F0FFFFFF</color>
+
+    <!-- Professional Colors -->
+    <color name="gradient_morning_start">#FF667eea</color>
+    <color name="gradient_morning_end">#FF764ba2</color>
+    <color name="card_glass">#80FFFFFF</color>
+    <color name="text_primary">#FF2D3436</color>
+    <color name="text_secondary">#FF636E72</color>
+    <color name="text_accent">#FF6C5CE7</color>
+</resources>
